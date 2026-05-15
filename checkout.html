@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Oiltec - شركة مصرية رائدة في الزيوت والمنتجات الغذائية والتصنيع المتكامل بخبرة ممتدة لأكثر من 80 عامًا."
+    />
+    <title>Oiltec | إتمام الطلب</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script>
+      tailwind = {
+        config: {
+          theme: {
+            extend: {
+              fontFamily: {
+                cairo: ['Cairo', 'sans-serif']
+              },
+              colors: {
+                brand: {
+                  emerald: '#047857',
+                  amber: '#D97706',
+                  charcoal: '#111827',
+                  light: '#F9FAFB'
+                }
+              },
+              boxShadow: {
+                soft: '0 10px 30px rgba(4, 120, 87, 0.18)',
+                glass: '0 10px 35px rgba(17, 24, 39, 0.18)'
+              }
+            }
+          }
+        }
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="bg-[var(--bg)] text-[var(--text)] antialiased">
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+    <header>
+      <div class="bg-[var(--primary)] text-white">
+        <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2 text-sm md:px-6">
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="tel:+201130306060" class="hover:text-amber-200 transition">
+              <i class="fa-solid fa-phone ml-2"></i>
+              <span dir="ltr">+201130306060</span>
+            </a>
+            <a href="mailto:info@oiltecegypt.com" class="hover:text-amber-200 transition">
+              <i class="fa-solid fa-envelope ml-2"></i>
+              info@oiltecegypt.com
+            </a>
+            <p class="hidden md:block">
+              <i class="fa-solid fa-location-dot ml-2"></i>
+              <span data-i18n="top.address">مدينة السادات، مصر</span>
+            </p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a aria-label="LinkedIn" href="#" class="hover:text-amber-200 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a aria-label="Facebook" href="#" class="hover:text-amber-200 transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="Instagram" href="#" class="hover:text-amber-200 transition"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div id="mainHeader" class="main-header sticky top-0 z-50 bg-[var(--surface)]/90">
+        <div class="mx-auto max-w-7xl px-4 md:px-6">
+          <div class="flex h-20 items-center justify-between">
+            <a href="#" class="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-[var(--primary)]">
+              <img src="https://oiltecegypt.com/wp-content/uploads/2026/03/logo-icon.webp" alt="Oiltec Icon" class="h-10 w-auto" />
+              <span>Oiltec</span>
+            </a>
+
+            <nav class="hidden items-center gap-6 lg:flex">
+              <a href="index.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.home">الرئيسية</a>
+              <a href="about.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.company">الشركة</a>
+
+              <div class="group relative">
+                <button class="inline-flex items-center gap-2 font-semibold hover:text-[var(--primary)]" data-mega-trigger="sectors">
+                  <span data-i18n="nav.sectors">قطاعات الأعمال</span>
+                  <i class="fa-solid fa-chevron-down text-xs"></i>
+                </button>
+                <div data-mega="sectors" class="mega-menu absolute right-0 mt-5 w-[560px] rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-glass">
+                  <h4 class="mb-4 text-lg font-bold text-[var(--primary)]" data-i18n="mega.sectors.title">منظومة متكاملة عبر سلاسل القيمة</h4>
+                  <div class="grid grid-cols-2 gap-3 text-sm">
+                    <a href="services.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-flask-vial ml-2 text-[var(--accent)]"></i><span data-i18n="mega.sectors.refining">تكرير الزيوت</span></a>
+                    <a href="services.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-soap ml-2 text-[var(--accent)]"></i><span data-i18n="mega.sectors.soap">الصابون والعناية الشخصية</span></a>
+                    <a href="services.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-jar ml-2 text-[var(--accent)]"></i><span data-i18n="mega.sectors.ghee">السمن النباتي</span></a>
+                    <a href="services.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-bottle-water ml-2 text-[var(--accent)]"></i><span data-i18n="mega.sectors.packaging">تصنيع العبوات البلاستيكية</span></a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="group relative">
+                <button class="inline-flex items-center gap-2 font-semibold hover:text-[var(--primary)]" data-mega-trigger="quality">
+                  <span data-i18n="nav.quality">الجودة</span>
+                  <i class="fa-solid fa-chevron-down text-xs"></i>
+                </button>
+                <div data-mega="quality" class="mega-menu absolute right-0 mt-5 w-[520px] rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6 shadow-glass">
+                  <h4 class="mb-4 text-lg font-bold text-[var(--primary)]" data-i18n="mega.quality.title">اعتماد عالمي ومعايير صارمة</h4>
+                  <div class="grid grid-cols-2 gap-3 text-sm">
+                    <a href="quality.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-certificate ml-2 text-[var(--accent)]"></i><span data-i18n="mega.quality.iso">شهادات ISO</span></a>
+                    <a href="quality.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-shield-heart ml-2 text-[var(--accent)]"></i><span data-i18n="mega.quality.safety">سلامة الغذاء</span></a>
+                    <a href="quality.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-microscope ml-2 text-[var(--accent)]"></i><span data-i18n="mega.quality.lab">معامل متطورة</span></a>
+                    <a href="quality.html" class="rounded-xl bg-[var(--surface-soft)] px-3 py-3 transition hover:bg-emerald-50 dark:hover:bg-emerald-900/30"><i class="fa-solid fa-list-check ml-2 text-[var(--accent)]"></i><span data-i18n="mega.quality.trace">التتبع والجودة الشاملة</span></a>
+                  </div>
+                </div>
+              </div>
+
+              <a href="export.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.export">التصدير</a>
+              <a href="media.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.impact">أثرنا</a>
+              <a href="media.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.media">مركز الإعلام</a>
+              <a href="careers.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.careers">الوظائف</a>
+              <a href="contact.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.contact">اتصل بنا</a>
+                          <a href="shop.html" class="nav-link font-semibold hover:text-[var(--primary)]" data-i18n="nav.shop">المتجر</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                          <a href="checkout.html" class="relative flex items-center justify-center h-10 w-10 rounded-full border border-[var(--border)] bg-[var(--surface-soft)] hover:bg-[var(--surface)] transition text-[var(--foreground)]" title="سلة المشتريات">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-badge hidden absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white">0</span>
+            </a>
+            <button id="langBtn" class="rounded-xl border border-[var(--border)] px-3 py-2 text-sm font-bold transition hover:bg-[var(--surface-soft)]" aria-label="Language switcher">
+                EN
+              </button>
+
+              <button id="themeToggle" class="switch flex items-center rounded-full border border-[var(--border)] bg-[var(--surface-soft)] px-1" aria-label="Toggle dark mode">
+                <span class="switch-dot inline-block h-6 w-6 rounded-full bg-[var(--accent)]"></span>
+              </button>
+
+              <button id="mobileToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[var(--border)] lg:hidden" aria-label="Open menu">
+                <i class="fa-solid fa-bars text-lg"></i>
+              </button>
+            </div>
+          </div>
+
+          <div id="mobileMenu" class="mobile-panel lg:hidden">
+            <div class="space-y-2 border-t border-[var(--border)] pb-4 pt-3">
+              <a href="index.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.home">الرئيسية</a>
+              <a href="about.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.company">الشركة</a>
+
+              <details class="rounded-xl border border-[var(--border)] px-3 py-2">
+                <summary class="cursor-pointer list-none font-semibold" data-i18n="nav.sectors">قطاعات الأعمال</summary>
+                <div class="mt-2 grid gap-2 text-sm">
+                  <a href="services.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.sectors.refining">تكرير الزيوت</a>
+                  <a href="services.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.sectors.soap">الصابون والعناية الشخصية</a>
+                  <a href="services.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.sectors.ghee">السمن النباتي</a>
+                  <a href="services.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.sectors.packaging">تصنيع العبوات البلاستيكية</a>
+                </div>
+              </details>
+
+              <details class="rounded-xl border border-[var(--border)] px-3 py-2">
+                <summary class="cursor-pointer list-none font-semibold" data-i18n="nav.quality">الجودة</summary>
+                <div class="mt-2 grid gap-2 text-sm">
+                  <a href="quality.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.quality.iso">شهادات ISO</a>
+                  <a href="quality.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.quality.safety">سلامة الغذاء</a>
+                  <a href="quality.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.quality.lab">معامل متطورة</a>
+                  <a href="quality.html" class="rounded-lg px-2 py-2 hover:bg-[var(--surface-soft)]" data-i18n="mega.quality.trace">التتبع والجودة الشاملة</a>
+                </div>
+              </details>
+
+              <a href="export.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.export">التصدير</a>
+              <a href="media.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.impact">أثرنا</a>
+              <a href="media.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.media">مركز الإعلام</a>
+              <a href="careers.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.careers">الوظائف</a>
+              <a href="shop.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.shop">المتجر</a>
+              <a href="contact.html" class="block rounded-xl px-3 py-2 hover:bg-[var(--surface-soft)]" data-i18n="nav.contact">اتصل بنا</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+      <main class="pt-20">
+    <section class="px-4 py-16 md:px-6">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-10 text-center">
+          <h2 class="text-3xl font-extrabold">إتمام الطلب</h2>
+          <p class="mt-4 text-[var(--muted)]">قم بمراجعة طلبك وإدخال بيانات الشحن</p>
+        </div>
+
+        <div class="grid gap-12 lg:grid-cols-[1fr_1.2fr]">
+          
+          <!-- Order Summary -->
+          <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-8 shadow-sm h-fit">
+            <h3 class="mb-6 text-xl font-bold">ملخص الطلب</h3>
+            <div id="orderSummary">
+              <!-- Rendered by store.js -->
+            </div>
+          </div>
+
+          <!-- Checkout Form -->
+          <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-8 shadow-sm">
+            <h3 class="mb-6 text-xl font-bold">بيانات الشحن</h3>
+            <form id="checkoutForm" class="space-y-6">
+              <div class="grid gap-6 md:grid-cols-2">
+                <div>
+                  <label class="mb-2 block text-sm font-semibold">الاسم بالكامل</label>
+                  <input type="text" required class="w-full rounded-xl border border-[var(--border)] bg-[var(--surface-soft)] px-4 py-3 outline-none focus:border-[var(--primary)]" />
+                </div>
+                <div>
+                  <label class="mb-2 block text-sm font-semibold">رقم الهاتف</label>
+                  <input type="tel" required class="w-full rounded-xl border border-[var(--border)] bg-[var(--surface-soft)] px-4 py-3 outline-none focus:border-[var(--primary)]" />
+                </div>
+              </div>
+              
+              <div>
+                <label class="mb-2 block text-sm font-semibold">المحافظة / المدينة</label>
+                <input type="text" required class="w-full rounded-xl border border-[var(--border)] bg-[var(--surface-soft)] px-4 py-3 outline-none focus:border-[var(--primary)]" />
+              </div>
+
+              <div>
+                <label class="mb-2 block text-sm font-semibold">العنوان بالتفصيل</label>
+                <textarea rows="3" required class="w-full rounded-xl border border-[var(--border)] bg-[var(--surface-soft)] px-4 py-3 outline-none focus:border-[var(--primary)]"></textarea>
+              </div>
+
+              <div class="rounded-xl border border-[var(--border)] bg-[var(--surface-soft)] p-4">
+                <h4 class="mb-2 font-bold">طريقة الدفع</h4>
+                <div class="flex items-center gap-3">
+                  <input type="radio" checked disabled class="h-5 w-5 accent-[var(--primary)]" />
+                  <span>الدفع نقداً عند الاستلام</span>
+                </div>
+              </div>
+
+              <button type="submit" id="placeOrderBtn" class="w-full rounded-full bg-[var(--primary)] py-4 font-bold text-white transition hover:bg-[var(--primary-dark)]">
+                تأكيد الطلب
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="fixed inset-0 z-[100] flex hidden items-center justify-center bg-black/60 p-4 backdrop-blur-sm">
+      <div class="w-full max-w-md rounded-3xl bg-[var(--surface)] p-8 text-center shadow-glass transform transition-transform scale-95 opacity-0 duration-300" id="successModalInner">
+        <div class="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-green-100 text-4xl text-green-600">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 class="mb-2 text-2xl font-bold text-[var(--foreground)]">تم تأكيد طلبك بنجاح!</h3>
+        <p class="mb-8 text-[var(--muted)]">سنتواصل معك قريباً لتأكيد موعد التسليم. شكراً لتسوقك معنا.</p>
+        <a href="index.html" class="block w-full rounded-full bg-[var(--primary)] py-3 font-bold text-white transition hover:bg-[var(--primary-dark)]">
+          العودة للرئيسية
+        </a>
+      </div>
+    </div>
+  </main>
+
+
+    <footer id="contact" class="bg-[var(--surface-soft)] px-4 pb-6 pt-14 md:px-6">
+      <div class="mx-auto grid max-w-7xl gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <img src="https://oiltecegypt.com/wp-content/uploads/2026/03/footer-logo.webp" alt="Oiltec Logo" class="mb-4 h-14 w-auto" />
+          <p class="mb-3 text-sm text-[var(--muted)]" data-i18n="footer.brandDesc">شريك صناعي استراتيجي يقدّم حلول تصنيع غذائي متكاملة بمعايير جودة عالمية.</p>
+          <p class="text-sm"><i class="fa-solid fa-phone ml-2 text-[var(--primary)]"></i><span dir="ltr">+201130306060</span></p>
+          <p class="text-sm"><i class="fa-solid fa-envelope ml-2 text-[var(--primary)]"></i>info@oiltecegypt.com</p>
+          <p class="text-sm" data-i18n="top.address"><i class="fa-solid fa-location-dot ml-2 text-[var(--primary)]"></i>مدينة السادات، مصر</p>
+        </div>
+
+        <div>
+          <h4 class="mb-4 text-lg font-bold" data-i18n="footer.quick">روابط سريعة</h4>
+          <ul class="space-y-2 text-sm text-[var(--muted)]">
+            <li><a href="index.html" class="hover:text-[var(--primary)]" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="about.html" class="hover:text-[var(--primary)]" data-i18n="nav.company">الشركة</a></li>
+            <li><a href="products.html" class="hover:text-[var(--primary)]" data-i18n="products.title">المنتجات المميزة</a></li>
+            <li><a href="export.html" class="hover:text-[var(--primary)]" data-i18n="nav.export">التصدير</a></li>
+            <li><a href="shop.html" class="hover:text-[var(--primary)]" data-i18n="nav.shop">المتجر</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="mb-4 text-lg font-bold" data-i18n="footer.services">الخدمات</h4>
+          <ul class="space-y-2 text-sm text-[var(--muted)]">
+            <li data-i18n="services.refining">تكرير الزيوت</li>
+            <li data-i18n="services.ghee">السمن النباتي</li>
+            <li data-i18n="services.soap">الصابون والعناية الشخصية</li>
+            <li data-i18n="services.bottles">تصنيع الزجاجات البلاستيكية</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="mb-4 text-lg font-bold" data-i18n="footer.news">النشرة البريدية</h4>
+          <p class="mb-3 text-sm text-[var(--muted)]" data-i18n="footer.newsDesc">اشترك للحصول على آخر الأخبار والتحديثات.</p>
+          <form id="newsletterForm" class="space-y-3" novalidate>
+            <input
+              id="newsletterInput"
+              type="email"
+              class="w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-sm outline-none ring-0 placeholder:text-gray-400 focus:border-[var(--primary)]"
+              placeholder="البريد الإلكتروني"
+              data-i18n-placeholder="footer.emailPlaceholder"
+            />
+            <button type="submit" class="w-full rounded-xl bg-[var(--accent)] px-4 py-3 font-bold text-white transition hover:brightness-110" data-i18n="footer.subscribe">اشترك الآن</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mx-auto mt-8 max-w-7xl border-t border-[var(--border)] pt-4 text-center text-sm text-[var(--muted)]">
+        <p data-i18n="footer.copy">©2026 Oiltec. جميع الحقوق محفوظة. مدعوم من Vortex</p>
+      </div>
+    </footer>
+
+    <a
+      class="quick-whatsapp fixed bottom-5 right-5 z-50 inline-flex h-14 w-14 items-center justify-center rounded-full bg-green-500 text-2xl text-white shadow-2xl transition hover:scale-110"
+      href="https://wa.me/201130306060"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button id="backToTop" class="back-to-top" aria-label="العودة للأعلى">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">
+      <span id="toastText"></span>
+    </div>
+
+    <script src="store.js"></script>
+  <script src="scripts.js"></script>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('checkoutForm');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        if (store.cart.length === 0) return;
+        
+        // Clear cart
+        store.clearCart();
+        
+        // Show success modal
+        const modal = document.getElementById('successModal');
+        const modalInner = document.getElementById('successModalInner');
+        modal.classList.remove('hidden');
+        
+        // Animate in
+        setTimeout(() => {
+          modalInner.classList.remove('scale-95', 'opacity-0');
+          modalInner.classList.add('scale-100', 'opacity-100');
+        }, 10);
+      });
+    });
+  </script>
+</body>
+
+</html>
